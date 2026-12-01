@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Nimanthi Weerakoon
 
 <p align="center">
-  💻 Data Science Undergraduate | 📊 Data Analytics & Machine Learning | 🌱 Aspiring Data Engineer
+  💻 Data Science Undergraduate | 📊 Data Analyst | 🌱 Aspiring Data Engineer | 🌐 Full-Stack Developer
 </p>
 
 <p align="center">
-  📧 <a href="mailto:dinunimweerakoon@gmail.com">Email</a> •
-  🔗 <a href="https://www.linkedin.com/in/nimanthi-weerakoon">LinkedIn</a>
+📧 Email: dinunimweerakoon@gmail.com • 
+🔗 LinkedIn: www.linkedin.com/in/nimanthi-weerakoon
 </p>
 
 ---
