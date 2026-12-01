@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Nimanthi Weerakoon
 
 <p align="center">
-  💻 Data Science Undergraduate | 📊 Data Analyst | 🌱 Aspiring Data Engineer | 🌐 Full-Stack Developer
+  💻 Data Science Undergraduate | 📊 Data Analyst | 🌱 Aspiring Data Engineer | 🌐 Data Scientist
 </p>
 
 <p align="center">
