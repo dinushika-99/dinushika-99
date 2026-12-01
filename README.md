@@ -156,8 +156,6 @@
 - Connects farmers, buyers, and drivers
 - Crop listings and delivery management
 
----
-
-## ✨ Quote
+-----------
 
 > “Data has stories — I help them speak.”
